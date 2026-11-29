@@ -1,0 +1,8 @@
+2.1 Why are the variables declared as private?
+To hide the internal data of the Student class and protect it from unauthorized or accidental direct modification from outside the class (Encapsulation).
+
+2.2 What happens if the variables are declared public?
+Any external class can read or overwrite the variables directly without validation or control, breaking data security and encapsulation.
+
+2.3 Why do we use getters and setters?
+Getters safely read private field values, while setters control how values are updated (allowing validation, formatting, or read-only/write-only rules).
