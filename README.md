@@ -3,8 +3,8 @@
 ## Student & Course Information
 - **Student Name:** Sohib Eldaw Rizigalla Mohamed
 - **Student ID:** 202509010032
-- **Class Code:** [BIT1123]
-- **Program:** [BIT]
+- **Class Code:** BIT1123
+- **Program:** BIT
 - **Course:** DIT1113 / BIT1123 / BISE2093 – Object Oriented Programming
 - **Institution:** City University Malaysia (Cyberjaya Campus)
 - **Lecturer:** Sir Nazmirul Izzad Bin Nassir
